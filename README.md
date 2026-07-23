@@ -1,16 +1,47 @@
-## Hi there 👋
+# Hi 👋, I'm Arockia Jebarani M
 
-<!--
-**Arockia-Data-Analyst/Arockia-Data-Analyst** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 📊 Aspiring Data Analyst | MBA – Business Analytics
 
-Here are some ideas to get you started:
+I am an aspiring Data Analyst passionate about transforming raw data into meaningful insights. I enjoy working with Excel, SQL, Python, and Power BI to solve business problems through data-driven decision-making.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠️ Skills
+
+- Microsoft Excel
+- SQL (MySQL)
+- Python
+- Pandas
+- Matplotlib
+- SciPy
+- NumPy
+- Statistics & Probability
+- MongoDB
+- Power BI
+- Data Cleaning
+- Data Visualization
+- Business Analytics
+
+---
+
+## 📂 Featured Projects
+
+### ✈️ Airline Operations Performance Dashboard (Excel)
+- Interactive dashboard using Pivot Tables, Pivot Charts, KPI Cards, and Slicers.
+- Analyzed airline delays, cancellations, and operational performance.
+
+### 📊 Sales Analysis Dashboard (Power BI)
+- Interactive Power BI dashboard for sales performance analysis.
+
+### 🐍 Employee Engagement Analysis (Python)
+- Performed exploratory data analysis using Python and Pandas.
+
+### 🗄️ SQL Sales Analysis
+- Wrote SQL queries to extract business insights from sales data.
+
+---
+
+## 📫 Connect with Me
+
+- LinkedIn: www.linkedin.com/in/arockia-jebarani-910779324
+- GitHub: https://github.com/Arockia-Data-Analyst
